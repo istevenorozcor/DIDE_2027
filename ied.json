@@ -1,0 +1,689 @@
+{
+ "id": "ied",
+ "titulo": "Flujo de IED",
+ "unidad": "Millones de dólares",
+ "sufijo": "",
+ "decimales": 0,
+ "periodicidad": "Trimestral",
+ "fuente": "Banco de la República, Inversión Extranjera Directa en Colombia",
+ "actualizado": null,
+ "notas": [
+  "Total actividades económicas",
+  "Definitivo: 1996 a 2019; Preliminar: 2020 a 2021; Provisional: 2022 a 2026"
+ ],
+ "archivo": "IED.xlsx",
+ "frecuencia": 4,
+ "corte": "2026-T3",
+ "procesado": "2026-12-17T07:54:40-05:00",
+ "controles": [
+  "123 trimestres continuos",
+  "suma trimestral igual al total anual en 31 años"
+ ],
+ "red": {
+  "tipo": "Perceptrón multicapa autorregresivo (MLP)",
+  "forma": [
+   10,
+   8,
+   1
+  ],
+  "entradas": "8 rezagos + 2 términos estacionales de Fourier",
+  "transformacion": "diferencia logarítmica del periodo",
+  "activacion": "tanh (ocultas), lineal (salida)",
+  "optimizador": "L-BFGS",
+  "l2": 10.0,
+  "ensamble": 30,
+  "parametros": 97,
+  "observaciones": 114,
+  "muestra": "1996-T1 a 2026-T3"
+ },
+ "validacion": {
+  "mae": 720.7299,
+  "mae_referencia": 917.0355,
+  "referencia": "mismo periodo del año anterior",
+  "origenes": 12,
+  "horizonte": 3
+ },
+ "historico": [
+  {
+   "p": "1996-T1",
+   "v": 539.8782,
+   "e": "Definitivo"
+  },
+  {
+   "p": "1996-T2",
+   "v": 491.0933,
+   "e": "Definitivo"
+  },
+  {
+   "p": "1996-T3",
+   "v": 1040.8209,
+   "e": "Definitivo"
+  },
+  {
+   "p": "1996-T4",
+   "v": 1039.8842,
+   "e": "Definitivo"
+  },
+  {
+   "p": "1997-T1",
+   "v": 1114.5525,
+   "e": "Definitivo"
+  },
+  {
+   "p": "1997-T2",
+   "v": 1189.3725,
+   "e": "Definitivo"
+  },
+  {
+   "p": "1997-T3",
+   "v": 1558.2932,
+   "e": "Definitivo"
+  },
+  {
+   "p": "1997-T4",
+   "v": 1699.9983,
+   "e": "Definitivo"
+  },
+  {
+   "p": "1998-T1",
+   "v": 665.2421,
+   "e": "Definitivo"
+  },
+  {
+   "p": "1998-T2",
+   "v": 399.8088,
+   "e": "Definitivo"
+  },
+  {
+   "p": "1998-T3",
+   "v": 842.2566,
+   "e": "Definitivo"
+  },
+  {
+   "p": "1998-T4",
+   "v": 921.5187,
+   "e": "Definitivo"
+  },
+  {
+   "p": "1999-T1",
+   "v": 505.0647,
+   "e": "Definitivo"
+  },
+  {
+   "p": "1999-T2",
+   "v": 510.1337,
+   "e": "Definitivo"
+  },
+  {
+   "p": "1999-T3",
+   "v": 220.6305,
+   "e": "Definitivo"
+  },
+  {
+   "p": "1999-T4",
+   "v": 272.0782,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2000-T1",
+   "v": 387.7899,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2000-T2",
+   "v": 601.3568,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2000-T3",
+   "v": 773.0789,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2000-T4",
+   "v": 674.2343,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2001-T1",
+   "v": 554.4154,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2001-T2",
+   "v": 1041.7375,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2001-T3",
+   "v": 234.0115,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2001-T4",
+   "v": 711.7783,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2002-T1",
+   "v": 909.0146,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2002-T2",
+   "v": 601.6655,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2002-T3",
+   "v": 197.1671,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2002-T4",
+   "v": 425.8509,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2003-T1",
+   "v": 319.1839,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2003-T2",
+   "v": 519.9457,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2003-T3",
+   "v": 540.9807,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2003-T4",
+   "v": 340.3832,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2004-T1",
+   "v": 681.632,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2004-T2",
+   "v": 747.5152,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2004-T3",
+   "v": 885.5052,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2004-T4",
+   "v": 800.9834,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2005-T1",
+   "v": 880.219,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2005-T2",
+   "v": 1600.177,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2005-T3",
+   "v": 978.7979,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2005-T4",
+   "v": 6776.2233,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2006-T1",
+   "v": 1202.6757,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2006-T2",
+   "v": 1809.7021,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2006-T3",
+   "v": 1727.1846,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2006-T4",
+   "v": 2011.0629,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2007-T1",
+   "v": 2026.2817,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2007-T2",
+   "v": 2228.7364,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2007-T3",
+   "v": 2325.7286,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2007-T4",
+   "v": 2305.0177,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2008-T1",
+   "v": 2717.5377,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2008-T2",
+   "v": 2346.3659,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2008-T3",
+   "v": 2597.9697,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2008-T4",
+   "v": 2902.2824,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2009-T1",
+   "v": 2289.8999,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2009-T2",
+   "v": 2789.6884,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2009-T3",
+   "v": 1959.09,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2009-T4",
+   "v": 996.0678,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2010-T1",
+   "v": 1205.5503,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2010-T2",
+   "v": 1944.8966,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2010-T3",
+   "v": 2348.6097,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2010-T4",
+   "v": 930.933,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2011-T1",
+   "v": 3113.321,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2011-T2",
+   "v": 3103.6952,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2011-T3",
+   "v": 3776.3659,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2011-T4",
+   "v": 4653.6666,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2012-T1",
+   "v": 3533.3334,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2012-T2",
+   "v": 4233.159,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2012-T3",
+   "v": 3327.7589,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2012-T4",
+   "v": 3945.7278,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2013-T1",
+   "v": 3670.2915,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2013-T2",
+   "v": 4015.0609,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2013-T3",
+   "v": 4712.9745,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2013-T4",
+   "v": 3812.0922,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2014-T1",
+   "v": 3789.9269,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2014-T2",
+   "v": 4945.4088,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2014-T3",
+   "v": 3673.1804,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2014-T4",
+   "v": 3760.1856,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2015-T1",
+   "v": 3248.5433,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2015-T2",
+   "v": 4068.1552,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2015-T3",
+   "v": 2197.1584,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2015-T4",
+   "v": 2106.6756,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2016-T1",
+   "v": 4681.3605,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2016-T2",
+   "v": 3656.9846,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2016-T3",
+   "v": 2243.874,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2016-T4",
+   "v": 3275.7185,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2017-T1",
+   "v": 2459.1109,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2017-T2",
+   "v": 2492.1667,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2017-T3",
+   "v": 4956.7035,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2017-T4",
+   "v": 3792.8993,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2018-T1",
+   "v": 1982.3242,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2018-T2",
+   "v": 3772.9442,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2018-T3",
+   "v": 2704.4028,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2018-T4",
+   "v": 2839.0215,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2019-T1",
+   "v": 3393.7019,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2019-T2",
+   "v": 4090.1557,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2019-T3",
+   "v": 3163.0931,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2019-T4",
+   "v": 3342.2033,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2020-T1",
+   "v": 3174.5997,
+   "e": "Preliminar"
+  },
+  {
+   "p": "2020-T2",
+   "v": 1371.381,
+   "e": "Preliminar"
+  },
+  {
+   "p": "2020-T3",
+   "v": 843.9886,
+   "e": "Preliminar"
+  },
+  {
+   "p": "2020-T4",
+   "v": 2068.6556,
+   "e": "Preliminar"
+  },
+  {
+   "p": "2021-T1",
+   "v": 2306.8534,
+   "e": "Preliminar"
+  },
+  {
+   "p": "2021-T2",
+   "v": 1997.0242,
+   "e": "Preliminar"
+  },
+  {
+   "p": "2021-T3",
+   "v": 2706.9889,
+   "e": "Preliminar"
+  },
+  {
+   "p": "2021-T4",
+   "v": 2550.4687,
+   "e": "Preliminar"
+  },
+  {
+   "p": "2022-T1",
+   "v": 4934.489,
+   "e": "Provisional"
+  },
+  {
+   "p": "2022-T2",
+   "v": 5042.6007,
+   "e": "Provisional"
+  },
+  {
+   "p": "2022-T3",
+   "v": 3113.2184,
+   "e": "Provisional"
+  },
+  {
+   "p": "2022-T4",
+   "v": 4091.9174,
+   "e": "Provisional"
+  },
+  {
+   "p": "2023-T1",
+   "v": 4163.9036,
+   "e": "Provisional"
+  },
+  {
+   "p": "2023-T2",
+   "v": 5334.7646,
+   "e": "Provisional"
+  },
+  {
+   "p": "2023-T3",
+   "v": 3837.9731,
+   "e": "Provisional"
+  },
+  {
+   "p": "2023-T4",
+   "v": 3457.0615,
+   "e": "Provisional"
+  },
+  {
+   "p": "2024-T1",
+   "v": 3547.4874,
+   "e": "Provisional"
+  },
+  {
+   "p": "2024-T2",
+   "v": 2765.9058,
+   "e": "Provisional"
+  },
+  {
+   "p": "2024-T3",
+   "v": 3304.5493,
+   "e": "Provisional"
+  },
+  {
+   "p": "2024-T4",
+   "v": 4065.9337,
+   "e": "Provisional"
+  },
+  {
+   "p": "2025-T1",
+   "v": 2839.4949,
+   "e": "Provisional"
+  },
+  {
+   "p": "2025-T2",
+   "v": 3455.8241,
+   "e": "Provisional"
+  },
+  {
+   "p": "2025-T3",
+   "v": 3087.3349,
+   "e": "Provisional"
+  },
+  {
+   "p": "2025-T4",
+   "v": 2372.2864,
+   "e": "Provisional"
+  },
+  {
+   "p": "2026-T1",
+   "v": 3959.8183,
+   "e": "Provisional"
+  },
+  {
+   "p": "2026-T2",
+   "v": 4543.7767,
+   "e": "Provisional"
+  },
+  {
+   "p": "2026-T3",
+   "v": 4008.4667,
+   "e": "Provisional"
+  }
+ ],
+ "pronostico": [
+  {
+   "p": "2026-T4",
+   "v": 3936.8941,
+   "lo80": 2384.1463,
+   "hi80": 5489.6419,
+   "lo95": 1562.2174,
+   "hi95": 6311.5708
+  },
+  {
+   "p": "2027-T1",
+   "v": 4528.5342,
+   "lo80": 2742.438,
+   "hi80": 6314.6304,
+   "lo95": 1796.9889,
+   "hi95": 7260.0795
+  },
+  {
+   "p": "2027-T2",
+   "v": 4392.7413,
+   "lo80": 2660.2031,
+   "hi80": 6125.2794,
+   "lo95": 1743.1042,
+   "hi95": 7042.3783
+  }
+ ]
+}

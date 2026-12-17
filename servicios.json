@@ -1,0 +1,361 @@
+{
+ "id": "servicios",
+ "titulo": "Exportación de servicios",
+ "unidad": "Millones de dólares",
+ "sufijo": "",
+ "decimales": 1,
+ "periodicidad": "Mensual",
+ "fuente": "DANE, Encuesta Mensual de Comercio Exterior de Servicios (EMCES). Cálculos: DANE",
+ "actualizado": "30 de noviembre de 2026",
+ "notas": [
+  "Suma de 7 agrupaciones CABPS publicadas en miles de dólares",
+  "Información provisional",
+  "No incluye construcción, viajes, servicios financieros ni seguros y pensiones",
+  "No comparable con la Balanza de Pagos del Banco de la República"
+ ],
+ "archivo": "X_Servicios.xlsx",
+ "frecuencia": 12,
+ "corte": "2026-09",
+ "procesado": "2026-12-17T07:53:17-05:00",
+ "controles": [
+  "57 meses continuos",
+  "suma mensual igual al total anual en las 7 agrupaciones"
+ ],
+ "red": {
+  "tipo": "Perceptrón multicapa autorregresivo (MLP)",
+  "forma": [
+   6,
+   4,
+   1
+  ],
+  "entradas": "6 rezagos",
+  "transformacion": "diferencia logarítmica interanual",
+  "activacion": "tanh (ocultas), lineal (salida)",
+  "optimizador": "L-BFGS",
+  "l2": 10.0,
+  "ensamble": 30,
+  "parametros": 33,
+  "observaciones": 39,
+  "muestra": "2022-01 a 2026-09"
+ },
+ "validacion": {
+  "mae": 19.0345,
+  "mae_referencia": 94.7283,
+  "referencia": "mismo periodo del año anterior",
+  "origenes": 6,
+  "horizonte": 3
+ },
+ "historico": [
+  {
+   "p": "2022-01",
+   "v": 462.417,
+   "e": "Provisional"
+  },
+  {
+   "p": "2022-02",
+   "v": 467.8544,
+   "e": "Provisional"
+  },
+  {
+   "p": "2022-03",
+   "v": 517.4174,
+   "e": "Provisional"
+  },
+  {
+   "p": "2022-04",
+   "v": 508.2729,
+   "e": "Provisional"
+  },
+  {
+   "p": "2022-05",
+   "v": 521.6886,
+   "e": "Provisional"
+  },
+  {
+   "p": "2022-06",
+   "v": 571.3978,
+   "e": "Provisional"
+  },
+  {
+   "p": "2022-07",
+   "v": 577.2594,
+   "e": "Provisional"
+  },
+  {
+   "p": "2022-08",
+   "v": 580.2285,
+   "e": "Provisional"
+  },
+  {
+   "p": "2022-09",
+   "v": 593.8814,
+   "e": "Provisional"
+  },
+  {
+   "p": "2022-10",
+   "v": 559.2467,
+   "e": "Provisional"
+  },
+  {
+   "p": "2022-11",
+   "v": 557.8391,
+   "e": "Provisional"
+  },
+  {
+   "p": "2022-12",
+   "v": 676.1536,
+   "e": "Provisional"
+  },
+  {
+   "p": "2023-01",
+   "v": 520.3892,
+   "e": "Provisional"
+  },
+  {
+   "p": "2023-02",
+   "v": 509.7435,
+   "e": "Provisional"
+  },
+  {
+   "p": "2023-03",
+   "v": 559.6494,
+   "e": "Provisional"
+  },
+  {
+   "p": "2023-04",
+   "v": 557.0556,
+   "e": "Provisional"
+  },
+  {
+   "p": "2023-05",
+   "v": 558.5631,
+   "e": "Provisional"
+  },
+  {
+   "p": "2023-06",
+   "v": 599.5994,
+   "e": "Provisional"
+  },
+  {
+   "p": "2023-07",
+   "v": 631.2944,
+   "e": "Provisional"
+  },
+  {
+   "p": "2023-08",
+   "v": 626.4858,
+   "e": "Provisional"
+  },
+  {
+   "p": "2023-09",
+   "v": 604.0926,
+   "e": "Provisional"
+  },
+  {
+   "p": "2023-10",
+   "v": 629.1054,
+   "e": "Provisional"
+  },
+  {
+   "p": "2023-11",
+   "v": 628.2432,
+   "e": "Provisional"
+  },
+  {
+   "p": "2023-12",
+   "v": 772.1179,
+   "e": "Provisional"
+  },
+  {
+   "p": "2024-01",
+   "v": 635.0849,
+   "e": "Provisional"
+  },
+  {
+   "p": "2024-02",
+   "v": 618.4936,
+   "e": "Provisional"
+  },
+  {
+   "p": "2024-03",
+   "v": 608.1134,
+   "e": "Provisional"
+  },
+  {
+   "p": "2024-04",
+   "v": 656.0902,
+   "e": "Provisional"
+  },
+  {
+   "p": "2024-05",
+   "v": 631.6646,
+   "e": "Provisional"
+  },
+  {
+   "p": "2024-06",
+   "v": 625.6696,
+   "e": "Provisional"
+  },
+  {
+   "p": "2024-07",
+   "v": 713.6341,
+   "e": "Provisional"
+  },
+  {
+   "p": "2024-08",
+   "v": 673.7466,
+   "e": "Provisional"
+  },
+  {
+   "p": "2024-09",
+   "v": 658.4365,
+   "e": "Provisional"
+  },
+  {
+   "p": "2024-10",
+   "v": 658.9351,
+   "e": "Provisional"
+  },
+  {
+   "p": "2024-11",
+   "v": 670.0979,
+   "e": "Provisional"
+  },
+  {
+   "p": "2024-12",
+   "v": 840.042,
+   "e": "Provisional"
+  },
+  {
+   "p": "2025-01",
+   "v": 710.5482,
+   "e": "Provisional"
+  },
+  {
+   "p": "2025-02",
+   "v": 632.0098,
+   "e": "Provisional"
+  },
+  {
+   "p": "2025-03",
+   "v": 678.4592,
+   "e": "Provisional"
+  },
+  {
+   "p": "2025-04",
+   "v": 697.2699,
+   "e": "Provisional"
+  },
+  {
+   "p": "2025-05",
+   "v": 686.6315,
+   "e": "Provisional"
+  },
+  {
+   "p": "2025-06",
+   "v": 738.4153,
+   "e": "Provisional"
+  },
+  {
+   "p": "2025-07",
+   "v": 794.9771,
+   "e": "Provisional"
+  },
+  {
+   "p": "2025-08",
+   "v": 752.0109,
+   "e": "Provisional"
+  },
+  {
+   "p": "2025-09",
+   "v": 731.5974,
+   "e": "Provisional"
+  },
+  {
+   "p": "2025-10",
+   "v": 763.3357,
+   "e": "Provisional"
+  },
+  {
+   "p": "2025-11",
+   "v": 739.8441,
+   "e": "Provisional"
+  },
+  {
+   "p": "2025-12",
+   "v": 967.9184,
+   "e": "Provisional"
+  },
+  {
+   "p": "2026-01",
+   "v": 775.3754,
+   "e": "Provisional"
+  },
+  {
+   "p": "2026-02",
+   "v": 727.4621,
+   "e": "Provisional"
+  },
+  {
+   "p": "2026-03",
+   "v": 786.7723,
+   "e": "Provisional"
+  },
+  {
+   "p": "2026-04",
+   "v": 791.4281,
+   "e": "Provisional"
+  },
+  {
+   "p": "2026-05",
+   "v": 774.1135,
+   "e": "Provisional"
+  },
+  {
+   "p": "2026-06",
+   "v": 819.6421,
+   "e": "Provisional"
+  },
+  {
+   "p": "2026-07",
+   "v": 874.2386,
+   "e": "Provisional"
+  },
+  {
+   "p": "2026-08",
+   "v": 866.1506,
+   "e": "Provisional"
+  },
+  {
+   "p": "2026-09",
+   "v": 869.9639,
+   "e": "Provisional"
+  }
+ ],
+ "pronostico": [
+  {
+   "p": "2026-10",
+   "v": 857.1867,
+   "lo80": 829.0776,
+   "hi80": 885.2958,
+   "lo95": 814.1984,
+   "hi95": 900.175
+  },
+  {
+   "p": "2026-11",
+   "v": 834.5718,
+   "lo80": 804.9722,
+   "hi80": 864.1714,
+   "lo95": 789.304,
+   "hi95": 879.8396
+  },
+  {
+   "p": "2026-12",
+   "v": 1089.228,
+   "lo80": 1041.0214,
+   "hi80": 1137.4347,
+   "lo95": 1015.5038,
+   "hi95": 1162.9523
+  }
+ ]
+}

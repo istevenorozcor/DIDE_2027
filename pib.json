@@ -1,0 +1,496 @@
+{
+ "id": "pib",
+ "titulo": "Crecimiento PIB",
+ "unidad": "Tasa de crecimiento anual, %",
+ "sufijo": "%",
+ "decimales": 1,
+ "periodicidad": "Trimestral",
+ "fuente": "DANE, Cuentas Nacionales Trimestrales (PIB_T)",
+ "actualizado": "17 de noviembre de 2026",
+ "notas": [
+  "Series encadenadas de volumen con año de referencia 2015, datos originales",
+  "Variación frente al mismo trimestre del año anterior",
+  "Definitivo: 2005 a 2023; Preliminar: 2025 a 2026; Provisional: 2024"
+ ],
+ "meta": {
+  "anio": 2030,
+  "valor": 6,
+  "nombre": "Misión Crecer",
+  "nota": "Meta indicativa"
+ },
+ "archivo": "PIB.xlsx",
+ "frecuencia": 4,
+ "corte": "2026-T3",
+ "procesado": "2026-12-17T07:53:12-05:00",
+ "controles": [
+  "87 trimestres continuos",
+  "tasa recalculada igual a la publicada (diferencia máxima 0,00 pp)"
+ ],
+ "red": {
+  "tipo": "Perceptrón multicapa autorregresivo (MLP)",
+  "forma": [
+   4,
+   4,
+   1
+  ],
+  "entradas": "2 rezagos + 2 términos estacionales de Fourier",
+  "transformacion": "diferencia logarítmica del periodo",
+  "activacion": "tanh (ocultas), lineal (salida)",
+  "optimizador": "L-BFGS",
+  "l2": 0.3,
+  "ensamble": 30,
+  "parametros": 25,
+  "observaciones": 84,
+  "muestra": "2005-T1 a 2026-T3"
+ },
+ "validacion": {
+  "mae": 0.9275,
+  "mae_referencia": 1.0568,
+  "referencia": "última tasa observada",
+  "origenes": 12,
+  "horizonte": 3
+ },
+ "historico": [
+  {
+   "p": "2006-T1",
+   "v": 6.3745,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2006-T2",
+   "v": 5.3229,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2006-T3",
+   "v": 7.6548,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2006-T4",
+   "v": 7.4027,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2007-T1",
+   "v": 6.7113,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2007-T2",
+   "v": 6.8623,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2007-T3",
+   "v": 6.8552,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2007-T4",
+   "v": 6.5424,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2008-T1",
+   "v": 5.177,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2008-T2",
+   "v": 4.7845,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2008-T3",
+   "v": 3.3187,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2008-T4",
+   "v": 0.2793,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2009-T1",
+   "v": 0.1446,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2009-T2",
+   "v": 0.6955,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2009-T3",
+   "v": 0.5329,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2009-T4",
+   "v": 3.0389,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2010-T1",
+   "v": 3.8801,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2010-T2",
+   "v": 4.6244,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2010-T3",
+   "v": 4.0474,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2010-T4",
+   "v": 5.3388,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2011-T1",
+   "v": 6.8002,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2011-T2",
+   "v": 6.7827,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2011-T3",
+   "v": 7.9185,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2011-T4",
+   "v": 6.3242,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2012-T1",
+   "v": 6.1351,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2012-T2",
+   "v": 4.846,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2012-T3",
+   "v": 2.2473,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2012-T4",
+   "v": 2.6964,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2013-T1",
+   "v": 2.382,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2013-T2",
+   "v": 5.3736,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2013-T3",
+   "v": 6.2488,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2013-T4",
+   "v": 6.3499,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2014-T1",
+   "v": 6.5992,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2014-T2",
+   "v": 3.4247,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2014-T3",
+   "v": 4.3858,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2014-T4",
+   "v": 3.7647,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2015-T1",
+   "v": 2.8286,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2015-T2",
+   "v": 3.4229,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2015-T3",
+   "v": 3.576,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2015-T4",
+   "v": 2.0587,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2016-T1",
+   "v": 2.3744,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2016-T2",
+   "v": 2.1216,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2016-T3",
+   "v": 1.5553,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2016-T4",
+   "v": 2.3067,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2017-T1",
+   "v": 1.0674,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2017-T2",
+   "v": 1.2667,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2017-T3",
+   "v": 1.6871,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2017-T4",
+   "v": 1.3963,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2018-T1",
+   "v": 1.649,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2018-T2",
+   "v": 2.7484,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2018-T3",
+   "v": 2.8813,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2018-T4",
+   "v": 2.9136,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2019-T1",
+   "v": 3.4764,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2019-T2",
+   "v": 3.0775,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2019-T3",
+   "v": 3.1244,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2019-T4",
+   "v": 3.0905,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2020-T1",
+   "v": 0.3419,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2020-T2",
+   "v": -16.7106,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2020-T3",
+   "v": -9.0775,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2020-T4",
+   "v": -3.3097,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2021-T1",
+   "v": 1.5229,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2021-T2",
+   "v": 18.4261,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2021-T3",
+   "v": 13.332,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2021-T4",
+   "v": 11.0492,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2022-T1",
+   "v": 8.079,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2022-T2",
+   "v": 12.3607,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2022-T3",
+   "v": 7.3836,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2022-T4",
+   "v": 2.3892,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2023-T1",
+   "v": 2.8244,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2023-T2",
+   "v": 0.4475,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2023-T3",
+   "v": -0.4279,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2023-T4",
+   "v": 0.6597,
+   "e": "Definitivo"
+  },
+  {
+   "p": "2024-T1",
+   "v": 0.2538,
+   "e": "Provisional"
+  },
+  {
+   "p": "2024-T2",
+   "v": 1.4756,
+   "e": "Provisional"
+  },
+  {
+   "p": "2024-T3",
+   "v": 1.5247,
+   "e": "Provisional"
+  },
+  {
+   "p": "2024-T4",
+   "v": 2.6073,
+   "e": "Provisional"
+  },
+  {
+   "p": "2025-T1",
+   "v": 2.4942,
+   "e": "Preliminar"
+  },
+  {
+   "p": "2025-T2",
+   "v": 1.8705,
+   "e": "Preliminar"
+  },
+  {
+   "p": "2025-T3",
+   "v": 3.839,
+   "e": "Preliminar"
+  },
+  {
+   "p": "2025-T4",
+   "v": 2.0868,
+   "e": "Preliminar"
+  },
+  {
+   "p": "2026-T1",
+   "v": 2.1359,
+   "e": "Preliminar"
+  },
+  {
+   "p": "2026-T2",
+   "v": 3.609,
+   "e": "Preliminar"
+  },
+  {
+   "p": "2026-T3",
+   "v": 0.4854,
+   "e": "Preliminar"
+  }
+ ],
+ "pronostico": [
+  {
+   "p": "2026-T4",
+   "v": 1.5315,
+   "lo80": -0.0613,
+   "hi80": 3.1243,
+   "lo95": -0.9044,
+   "hi95": 3.9675
+  },
+  {
+   "p": "2027-T1",
+   "v": 2.1816,
+   "lo80": 0.4977,
+   "hi80": 3.8655,
+   "lo95": -0.3937,
+   "hi95": 4.7569
+  },
+  {
+   "p": "2027-T2",
+   "v": 0.6418,
+   "lo80": -1.0672,
+   "hi80": 2.3509,
+   "lo95": -1.9719,
+   "hi95": 3.2556
+  }
+ ]
+}

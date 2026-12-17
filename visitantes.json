@@ -1,0 +1,359 @@
+{
+ "id": "visitantes",
+ "titulo": "Visitantes no residentes",
+ "unidad": "Extranjeros no residentes, personas",
+ "sufijo": "",
+ "decimales": 0,
+ "periodicidad": "Mensual",
+ "fuente": "Migración Colombia. Cálculos OEE – MinCIT",
+ "actualizado": "15 de octubre de 2026",
+ "notas": [
+  "No incluye colombianos residentes en el exterior ni pasajeros de cruceros",
+  "Febrero de 2023 ajustado a 330.208: total del primer trimestre (990.504, MinCIT, 27 de abril de 2023) menos enero y marzo"
+ ],
+ "archivo": "Visitantes_No_Residentes.xlsx",
+ "frecuencia": 12,
+ "corte": "2026-09",
+ "procesado": "2026-12-17T07:54:46-05:00",
+ "controles": [
+  "57 meses continuos",
+  "1 dato ajustado"
+ ],
+ "red": {
+  "tipo": "Perceptrón multicapa autorregresivo (MLP)",
+  "forma": [
+   3,
+   4,
+   1
+  ],
+  "entradas": "3 rezagos",
+  "transformacion": "diferencia logarítmica interanual",
+  "activacion": "tanh (ocultas), lineal (salida)",
+  "optimizador": "L-BFGS",
+  "l2": 1.0,
+  "ensamble": 30,
+  "parametros": 21,
+  "observaciones": 42,
+  "muestra": "2022-01 a 2026-09"
+ },
+ "validacion": {
+  "mae": 28449.9485,
+  "mae_referencia": 28136.6667,
+  "referencia": "mismo periodo del año anterior",
+  "origenes": 6,
+  "horizonte": 3
+ },
+ "historico": [
+  {
+   "p": "2022-01",
+   "v": 197182.0,
+   "e": "Publicado"
+  },
+  {
+   "p": "2022-02",
+   "v": 216232.0,
+   "e": "Publicado"
+  },
+  {
+   "p": "2022-03",
+   "v": 247502.0,
+   "e": "Publicado"
+  },
+  {
+   "p": "2022-04",
+   "v": 257074.0,
+   "e": "Publicado"
+  },
+  {
+   "p": "2022-05",
+   "v": 243207.0,
+   "e": "Publicado"
+  },
+  {
+   "p": "2022-06",
+   "v": 260572.0,
+   "e": "Publicado"
+  },
+  {
+   "p": "2022-07",
+   "v": 319511.0,
+   "e": "Publicado"
+  },
+  {
+   "p": "2022-08",
+   "v": 313916.0,
+   "e": "Publicado"
+  },
+  {
+   "p": "2022-09",
+   "v": 281219.0,
+   "e": "Publicado"
+  },
+  {
+   "p": "2022-10",
+   "v": 282367.0,
+   "e": "Publicado"
+  },
+  {
+   "p": "2022-11",
+   "v": 311937.0,
+   "e": "Publicado"
+  },
+  {
+   "p": "2022-12",
+   "v": 349212.0,
+   "e": "Publicado"
+  },
+  {
+   "p": "2023-01",
+   "v": 318925.0,
+   "e": "Publicado"
+  },
+  {
+   "p": "2023-02",
+   "v": 330208.0,
+   "e": "Ajustado"
+  },
+  {
+   "p": "2023-03",
+   "v": 341371.0,
+   "e": "Publicado"
+  },
+  {
+   "p": "2023-04",
+   "v": 313085.0,
+   "e": "Publicado"
+  },
+  {
+   "p": "2023-05",
+   "v": 298619.0,
+   "e": "Publicado"
+  },
+  {
+   "p": "2023-06",
+   "v": 327624.0,
+   "e": "Publicado"
+  },
+  {
+   "p": "2023-07",
+   "v": 400736.0,
+   "e": "Publicado"
+  },
+  {
+   "p": "2023-08",
+   "v": 375321.0,
+   "e": "Publicado"
+  },
+  {
+   "p": "2023-09",
+   "v": 312056.0,
+   "e": "Publicado"
+  },
+  {
+   "p": "2023-10",
+   "v": 304980.0,
+   "e": "Publicado"
+  },
+  {
+   "p": "2023-11",
+   "v": 358875.0,
+   "e": "Publicado"
+  },
+  {
+   "p": "2023-12",
+   "v": 394716.0,
+   "e": "Publicado"
+  },
+  {
+   "p": "2024-01",
+   "v": 356294.0,
+   "e": "Publicado"
+  },
+  {
+   "p": "2024-02",
+   "v": 380954.0,
+   "e": "Publicado"
+  },
+  {
+   "p": "2024-03",
+   "v": 378367.0,
+   "e": "Publicado"
+  },
+  {
+   "p": "2024-04",
+   "v": 335417.0,
+   "e": "Publicado"
+  },
+  {
+   "p": "2024-05",
+   "v": 335337.0,
+   "e": "Publicado"
+  },
+  {
+   "p": "2024-06",
+   "v": 359923.0,
+   "e": "Publicado"
+  },
+  {
+   "p": "2024-07",
+   "v": 416521.0,
+   "e": "Publicado"
+  },
+  {
+   "p": "2024-08",
+   "v": 417748.0,
+   "e": "Publicado"
+  },
+  {
+   "p": "2024-09",
+   "v": 338104.0,
+   "e": "Publicado"
+  },
+  {
+   "p": "2024-10",
+   "v": 346177.0,
+   "e": "Publicado"
+  },
+  {
+   "p": "2024-11",
+   "v": 388166.0,
+   "e": "Publicado"
+  },
+  {
+   "p": "2024-12",
+   "v": 451522.0,
+   "e": "Publicado"
+  },
+  {
+   "p": "2025-01",
+   "v": 398511.0,
+   "e": "Publicado"
+  },
+  {
+   "p": "2025-02",
+   "v": 395445.0,
+   "e": "Publicado"
+  },
+  {
+   "p": "2025-03",
+   "v": 397879.0,
+   "e": "Publicado"
+  },
+  {
+   "p": "2025-04",
+   "v": 364830.0,
+   "e": "Publicado"
+  },
+  {
+   "p": "2025-05",
+   "v": 348119.0,
+   "e": "Publicado"
+  },
+  {
+   "p": "2025-06",
+   "v": 367588.0,
+   "e": "Publicado"
+  },
+  {
+   "p": "2025-07",
+   "v": 444898.0,
+   "e": "Publicado"
+  },
+  {
+   "p": "2025-08",
+   "v": 420001.0,
+   "e": "Publicado"
+  },
+  {
+   "p": "2025-09",
+   "v": 329824.0,
+   "e": "Publicado"
+  },
+  {
+   "p": "2025-10",
+   "v": 354982.0,
+   "e": "Publicado"
+  },
+  {
+   "p": "2025-11",
+   "v": 394929.0,
+   "e": "Publicado"
+  },
+  {
+   "p": "2025-12",
+   "v": 460572.0,
+   "e": "Publicado"
+  },
+  {
+   "p": "2026-01",
+   "v": 408578.0,
+   "e": "Publicado"
+  },
+  {
+   "p": "2026-02",
+   "v": 409614.0,
+   "e": "Publicado"
+  },
+  {
+   "p": "2026-03",
+   "v": 419165.0,
+   "e": "Publicado"
+  },
+  {
+   "p": "2026-04",
+   "v": 349622.0,
+   "e": "Publicado"
+  },
+  {
+   "p": "2026-05",
+   "v": 327032.0,
+   "e": "Publicado"
+  },
+  {
+   "p": "2026-06",
+   "v": 309460.0,
+   "e": "Publicado"
+  },
+  {
+   "p": "2026-07",
+   "v": 424072.0,
+   "e": "Publicado"
+  },
+  {
+   "p": "2026-08",
+   "v": 376510.0,
+   "e": "Publicado"
+  },
+  {
+   "p": "2026-09",
+   "v": 312834.0,
+   "e": "Publicado"
+  }
+ ],
+ "pronostico": [
+  {
+   "p": "2026-10",
+   "v": 334233.9777,
+   "lo80": 303700.8122,
+   "hi80": 364767.1432,
+   "lo95": 287538.4374,
+   "hi95": 380929.5179
+  },
+  {
+   "p": "2026-11",
+   "v": 369501.2162,
+   "lo80": 329913.5825,
+   "hi80": 409088.85,
+   "lo95": 308958.3306,
+   "hi95": 430044.1018
+  },
+  {
+   "p": "2026-12",
+   "v": 433866.4054,
+   "lo80": 384657.0562,
+   "hi80": 483075.7547,
+   "lo95": 358608.6615,
+   "hi95": 509124.1493
+  }
+ ]
+}
